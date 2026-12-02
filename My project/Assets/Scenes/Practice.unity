@@ -265,6 +265,7 @@ GameObject:
   - component: {fileID: 768911212}
   - component: {fileID: 768911211}
   - component: {fileID: 768911210}
+  - component: {fileID: 768911214}
   m_Layer: 0
   m_Name: Tester
   m_TagString: Untagged
@@ -434,6 +435,24 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ArrayPractice
   golds: 2c010000b00400003200000020030000
+--- !u!114 &768911214
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 768911202}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c134069369ec53741b46be8c5c7aa51e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Battle
+  heroHp: 999999
+  heroAttack: 500000
+  heroDefense: 0
+  monsterHp: 1200000
+  monsterAttack: 1
+  monsterDefense: 0
 --- !u!1 &961739749
 GameObject:
   m_ObjectHideFlags: 0
